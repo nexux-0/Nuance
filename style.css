@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --color-cream: #FDFBF7;
+        --color-beige: #E6DCD3;
+        --color-gold: #C5A880;
+        --color-brown: #2D241E;
+        --color-sage: #8A9A86;
+    }
+}
+
+@layer utilities {
+    .bg-cream { background-color: var(--color-cream); }
+    .bg-beige { background-color: var(--color-beige); }
+    .bg-gold { background-color: var(--color-gold); }
+    .bg-brown { background-color: var(--color-brown); }
+    .bg-sage { background-color: var(--color-sage); }
+    
+    .text-cream { color: var(--color-cream); }
+    .text-beige { color: var(--color-beige); }
+    .text-gold { color: var(--color-gold); }
+    .text-brown { color: var(--color-brown); }
+    .text-sage { color: var(--color-sage); }
+    
+    .border-beige { border-color: var(--color-beige); }
+}
+
+.hero-img {
+    transform-origin: center;
+}

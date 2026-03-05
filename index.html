@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuance Centre de Beauté et Spa | Meknès</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-cream text-brown antialiased selection:bg-gold selection:text-white">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-cream/90 backdrop-blur-md border-b border-beige/30" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif text-brown font-semibold tracking-wide">Nuance<span class="text-gold">.</span></a>
+            
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#about" class="hover:text-gold transition-colors">About</a>
+                <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+                <a href="#testimonials" class="hover:text-gold transition-colors">Testimonials</a>
+                <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+            </div>
+
+            <a href="https://wa.me/212532865015" target="_blank" class="hidden md:flex items-center gap-2 bg-brown text-white px-5 py-2.5 rounded hover:bg-gold transition-colors text-sm uppercase tracking-wide">
+                <i data-lucide="calendar"></i> Book Now
+            </a>
+
+            <button class="md:hidden text-brown" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        
+        <div class="md:hidden absolute top-full left-0 w-full bg-cream shadow-lg border-t border-beige/30 hidden" id="mobile-menu">
+            <div class="flex flex-col p-6 space-y-4 text-center uppercase tracking-widest text-sm">
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#services" class="mobile-link">Services</a>
+                <a href="#gallery" class="mobile-link">Gallery</a>
+                <a href="#testimonials" class="mobile-link">Testimonials</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center overflow-hidden" id="hero">
+        <div class="absolute inset-0 w-full h-full">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2070&auto=format&fit=crop" alt="Spa Interior" class="w-full h-full object-cover hero-img">
+            <div class="absolute inset-0 bg-brown/30"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto hero-content">
+            <p class="text-white/90 uppercase tracking-[0.3em] text-sm md:text-base mb-6 font-medium">Meknès, Morocco</p>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif text-white mb-8 leading-tight">
+                Nuance Centre <br> <span class="text-gold italic">de Beauté et Spa</span>
+            </h1>
+            <p class="text-white/90 text-lg md:text-xl font-light mb-12 max-w-2xl mx-auto">
+                Luxury Beauty & Wellness Experience
+            </p>
+            <a href="https://wa.me/212532865015" target="_blank" class="inline-flex items-center gap-3 bg-gold text-white px-8 py-4 rounded-sm hover:bg-white hover:text-brown transition-all duration-300 text-sm uppercase tracking-widest group">
+                Book your moment of relaxation
+                <i data-lucide="arrow-right" class="group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 md:py-32 bg-cream section-fade">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?q=80&w=1740&auto=format&fit=crop" alt="Relaxation" class="rounded-t-full w-[85%] ml-auto object-cover aspect-[3/4] shadow-2xl shadow-beige/50">
+                <div class="absolute bottom-10 left-0 bg-white p-8 rounded-sm shadow-xl max-w-xs">
+                    <p class="font-serif text-3xl text-gold mb-2">4.8 <span class="text-xl">⭐</span></p>
+                    <p class="text-sm uppercase tracking-wider text-brown/70">Based on 120+ reviews</p>
+                </div>
+            </div>
+            <div class="space-y-8">
+                <h2 class="text-sm uppercase tracking-[0.2em] text-gold font-semibold">Our Philosophy</h2>
+                <h3 class="text-4xl md:text-5xl font-serif leading-tight">A Sanctuary of <br>Calm and Femininity.</h3>
+                <p class="text-lg text-brown/80 font-light leading-relaxed">
+                    Nuance Centre de Beauté et Spa is a premium beauty and wellness center dedicated to relaxation and self-care. We offer an exclusive relaxing experience for women, combining advanced beauty treatments and holistic wellness services in a luxurious, tranquil atmosphere.
+                </p>
+                <div class="grid grid-cols-2 gap-6 pt-6 border-t border-beige/50">
+                    <div>
+                        <i data-lucide="sparkles" class="text-gold mb-4 w-8 h-8"></i>
+                        <h4 class="font-serif text-xl mb-2">Premium Care</h4>
+                        <p class="text-sm text-brown/70">Expert diagnostics and personalized treatments.</p>
+                    </div>
+                    <div>
+                        <i data-lucide="flower-2" class="text-gold mb-4 w-8 h-8"></i>
+                        <h4 class="font-serif text-xl mb-2">Tranquil Aura</h4>
+                        <p class="text-sm text-brown/70">A calming space designed for your total relaxation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 md:py-32 bg-white section-fade">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-sm uppercase tracking-[0.2em] text-gold font-semibold mb-4">What We Offer</h2>
+                <h3 class="text-4xl md:text-5xl font-serif">Curated Experiences</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1587&auto=format&fit=crop" alt="Head Spa" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Head Spa</h4>
+                    <p class="text-brown/70 font-light">Deep scalp diagnostics and therapeutic massage for ultimate mental clarity.</p>
+                </div>
+
+                <div class="group cursor-pointer mt-0 md:mt-12">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1740&auto=format&fit=crop" alt="Massage" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Massage & Relaxation</h4>
+                    <p class="text-brown/70 font-light">Bespoke full-body treatments to release tension and restore harmony.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1674&auto=format&fit=crop" alt="Hair Care" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Hair Care</h4>
+                    <p class="text-brown/70 font-light">Professional styling, coloring, and revitalizing treatments.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1738&auto=format&fit=crop" alt="Manicure" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Manicure & Pedicure</h4>
+                    <p class="text-brown/70 font-light">Immaculate nail care using premium, long-lasting products.</p>
+                </div>
+
+                <div class="group cursor-pointer mt-0 md:mt-12">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1740&auto=format&fit=crop" alt="Beauty Treatments" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Beauty Treatments</h4>
+                    <p class="text-brown/70 font-light">Advanced facial therapies tailored to your skin's unique needs.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-sm mb-6 relative">
+                        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?q=80&w=1744&auto=format&fit=crop" alt="Waxing" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-brown/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <h4 class="font-serif text-2xl mb-2 group-hover:text-gold transition-colors">Waxing</h4>
+                    <p class="text-brown/70 font-light">Gentle and precise hair removal for flawless, smooth skin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-cream section-fade">
+        <div class="max-w-7xl mx-auto px-6 mb-16 flex justify-between items-end">
+            <div>
+                <h2 class="text-sm uppercase tracking-[0.2em] text-gold font-semibold mb-4">Gallery</h2>
+                <h3 class="text-4xl font-serif">A Glimpse of Serenity</h3>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 px-6 max-w-[1400px] mx-auto">
+            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?q=80&w=1740&auto=format&fit=crop" alt="Gallery" class="w-full aspect-square object-cover rounded-sm hover:opacity-90 transition-opacity">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2070&auto=format&fit=crop" alt="Gallery" class="w-full aspect-square object-cover rounded-sm hover:opacity-90 transition-opacity md:col-span-2 md:row-span-2">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1587&auto=format&fit=crop" alt="Gallery" class="w-full aspect-square object-cover rounded-sm hover:opacity-90 transition-opacity">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1674&auto=format&fit=crop" alt="Gallery" class="w-full aspect-square object-cover rounded-sm hover:opacity-90 transition-opacity">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1740&auto=format&fit=crop" alt="Gallery" class="w-full aspect-square object-cover rounded-sm hover:opacity-90 transition-opacity">
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 md:py-32 bg-sage section-fade text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1507652313519-d4e9174296fc?q=80&w=1740&auto=format&fit=crop" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-sm uppercase tracking-[0.2em] text-white/70 font-semibold mb-4">Testimonials</h2>
+                <h3 class="text-4xl md:text-5xl font-serif">What Our Clients Say</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-sm border border-white/20">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                    </div>
+                    <p class="font-light leading-relaxed mb-6 italic">"An absolutely relaxing atmosphere. The staff is professional and welcoming. The head spa experience was exceptional, highly recommend!"</p>
+                    <p class="font-serif text-lg">— Sarah M.</p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-sm border border-white/20">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                    </div>
+                    <p class="font-light leading-relaxed mb-6 italic">"High-quality treatments in a pristine environment. The manicure and pedicure were flawless. Best spa in Meknès."</p>
+                    <p class="font-serif text-lg">— Nadia B.</p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-10 rounded-sm border border-white/20">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                    </div>
+                    <p class="font-light leading-relaxed mb-6 italic">"A true sanctuary. The massage melted all my stress away. The aesthetic of the place immediately puts you at ease."</p>
+                    <p class="font-serif text-lg">— Amina K.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 md:py-32 bg-white section-fade">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-sm uppercase tracking-[0.2em] text-gold font-semibold mb-4">Visit Us</h2>
+                <h3 class="text-4xl md:text-5xl font-serif mb-8">Your Escape Awaits</h3>
+                
+                <div class="space-y-8 font-light text-brown/80 mb-12">
+                    <div class="flex items-start gap-4">
+                        <i data-lucide="map-pin" class="text-gold mt-1 w-6 h-6 shrink-0"></i>
+                        <div>
+                            <h4 class="font-medium text-brown mb-1">Address</h4>
+                            <p>Residence Khawla, Rue Ismailia<br>Meknès 50000, Morocco</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <i data-lucide="clock" class="text-gold mt-1 w-6 h-6 shrink-0"></i>
+                        <div>
+                            <h4 class="font-medium text-brown mb-1">Opening Hours</h4>
+                            <p>Open daily from 10:00 AM<br>Closes at 20:30 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <i data-lucide="phone" class="text-gold mt-1 w-6 h-6 shrink-0"></i>
+                        <div>
+                            <h4 class="font-medium text-brown mb-1">Contact</h4>
+                            <p>+212 5 32 86 50 15</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/212532865015" target="_blank" class="inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-sm hover:bg-[#1DA851] transition-colors text-sm uppercase tracking-widest font-medium">
+                    <i data-lucide="message-circle"></i> Contact via WhatsApp
+                </a>
+            </div>
+
+            <div class="h-[500px] w-full bg-beige rounded-sm overflow-hidden">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.2335439726224!2d-5.537311523455799!3d33.89892457321516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda045f0a799c051%3A0x22a1bf47eb50fb8!2sNUANCE%20CENTRE%20DE%20BEAUTE%20ET%20SPA!5e0!3m2!1sen!2sus!4v1709664283123!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brown text-white py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-2xl font-serif tracking-wide">Nuance<span class="text-gold">.</span></p>
+            <p class="text-white/50 text-sm font-light">&copy; 2026 Nuance Centre de Beauté et Spa. All rights reserved.</p>
+            <div class="flex gap-4 text-white/70">
+                <a href="#" class="hover:text-gold transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
